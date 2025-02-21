@@ -1,0 +1,6 @@
+TO BE ELABORATE
+
+"Il topo-conduttore, o superconduttore topologico, è una categoria speciale di materiali in grado di creare uno stato della materia completamente nuovo – non un solido, un liquido o un gas, ma uno stato topologico. Questo viene sfruttato per produrre un qubit più stabile, veloce, piccolo e controllabile digitalmente, senza i compromessi richiesti dalle alternative attuali.
+Questa svolta ha richiesto lo sviluppo di uno stack di materiali completamente nuovo, composto da arseniuro di indio e alluminio, che Microsoft ha progettato e fabbricato atomo per atomo. L’obiettivo è stato quello di creare nuove particelle quantistiche chiamate Majorane e sfruttare le loro proprietà uniche per raggiungere il prossimo orizzonte dell’informatica quantistica, ha dichiarato Microsoft.
+Il primo nucleo topologico al mondo che alimenta il Majorana 1 è affidabile per progettazione, incorporando una resistenza agli errori a livello hardware che lo rende più stabile."
+Fonte: https://www.ai4business.it/quantum-computing/majorana-1-un-nuovo-chip-microsoft-che-promette-computer-quantistici-piu-stabili/
