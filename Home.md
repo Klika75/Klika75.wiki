@@ -1,6 +1,6 @@
 Welcome to the Klika75 wiki!
 
-I will collect new words, new items, new learning points. 
+I will collect words, new items, learning points. 
 
 Follow me!
 
@@ -8,5 +8,5 @@ Follow me!
 *************************************
 Benvenuto sulla mia wiki!
 
-Inserirò nuove parole con cui vengo in contatto, nuovi strumenti e spunti da studiare.
+Inserirò parole con cui vengo in contatto quotidianamente e non, nuovi strumenti e spunti da studiare.
 
