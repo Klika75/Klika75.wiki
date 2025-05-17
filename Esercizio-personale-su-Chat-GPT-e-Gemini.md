@@ -1,7 +1,7 @@
 Ho dato lo stesso Prompt scritto senza troppo pensarci (quindi prompt abbastanza classico Role/Goal) a Chat GPT e Gemini (2.0 Flash) su un account che li ha il modalità base e gratuita. 
 Nessuno dei due mi soddisfa ma è stato interessante indagare cosa hanno (entrambi) interpretato male (per mancanza di miei dettagli di contesto) e cosa hanno esagerato.
 
-([Qui](https://www.linkedin.com/posts/valeria-guglielmino-61a66a5_spsitalia-ingegneri-cni-activity-7329167996399046656-JK1X?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAD8xPYBxPpdy_cIp8D07ildTYJH-F8fZrg) il risultato rivisto e pubblicato )  
+([Qui](https://www.linkedin.com/posts/valeria-guglielmino-61a66a5_si-%C3%A8-concluso-ieri-con-grande-partecipazione-activity-7329410135263494144-XTOW?utm_source=share&utm_medium=member_desktop&rcm=ACoAAAD8xPYBxPpdy_cIp8D07ildTYJH-F8fZrg) il risultato rivisto e pubblicato )  
 
 **Prompt**: 
 Aiutami! Sei un ingegnere, credi in questi valori, vuoi condividere in modo chiaro professionale ed informale questi spunti. Sono appunti di un convegno di ieri. "orgoglio di fare bene le cose, avere relazioni di qualità,fare rete, innovatori per professione ed aperti all'interdisciplinarietà, ai come strumento da governare e l'ing accompagna, deve esserci l'esperto di dominio, si può cercare in eu di fare la ai + etica, investire nel costruire le modalità per la compliance, far capire l'importanza dell'assest inventory per mappare l'esistente e poi migliorare, aumentare la consapevolezza dei rischi di sicurezzza informatica"
