@@ -4,10 +4,10 @@
 [Come è stato generato: Pagina https://mermaid.live/ codice tratto da https://github.com/microsoft/mcp-for-beginners/tree/main/00-Introduction]
 
 Snippet: 
----
+
 title: MCP Server Architecture and Component Interactions
 description: A diagram showing how AI models interact with MCP servers and various tools, depicting the request flow and server components including Tool Registry, Authentication, Request Handler, and Response Formatter
----
+
 graph TD
     Client[MCP Client/Application] -->|Sends Request| A
     A -->|Returns Response| Client
